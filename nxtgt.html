@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Starter Website</title>
+  <!-- Pico CSS (required by the Web Page Designer GPT spec) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <style>
+    /* Small visual enhancements: spacing, max widths, and a soft hero */
+    body { padding-top: 1.25rem; }
+    header.hero { padding: 2rem 0; background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02)); }
+    header.hero .container { display: grid; gap: 1rem; align-items: center; }
+    .grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+    @media(min-width: 840px) { .grid { grid-template-columns: 2fr 1fr; } }
+    figure img { width: 100%; height: auto; border-radius: 8px; }
+    .subscribe-card { padding: 1rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    footer.container { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.05); }
+    nav.container-fluid { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+    nav.container-fluid ul { display:flex; gap:0.75rem; list-style:none; padding:0; margin:0; }
+  </style>
+</head>
+<body>
+  <!-- Navigation bar (required structure) -->
+  <nav class="container-fluid" aria-label="Main navigation">
+    <ul>
+      <li><strong>MyBrand</strong></li>
+    </ul>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact" role="button">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <!-- Hero / Intro -->
+    <header class="hero container">
+      <div class="grid">
+        <section>
+          <hgroup>
+            <h2>Build something great</h2>
+            <h3>Starter website skeleton you can customize</h3>
+          </hgroup>
+          <p>Welcome! This template uses Pico.css for clean defaults and a tiny custom stylesheet to add spacing and a simple grid layout. Replace the text and images and add your own pages.</p>
+          <p><a href="#contact" class="contrast">Get in touch</a></p>
+        </section>
+        <aside>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Workspace with laptop and coffee">
+            <figcaption><a href="#" target="_blank">Photo by Unsplash</a></figcaption>
+          </figure>
+        </aside>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section id="about">
+        <hgroup>
+          <h2>About this site</h2>
+          <h3>What you'll find here</h3>
+        </hgroup>
+        <p>This is a single-file starter site. It's great for learning HTML/CSS, prototyping, or publishing a small personal page. Expand it by adding new files, linking them from the nav, or using a static site generator later.</p>
+
+        <h3>Next steps</h3>
+        <p>Try editing the HTML: change headings, swap the image URL to your own, or add a new <code>&lt;section&gt;</code> for a portfolio or blog posts.</p>
+
+        <h3>Tech you can add</h3>
+        <p>JavaScript for interactivity, a small CSS file for custom themes, or a build step (for example: build Sass → CSS).</p>
+      </section>
+
+      <!-- Subscription Section (required structure) -->
+      <section aria-label="Subscribe example" class="subscribe-card">
+        <article>
+          <hgroup>
+            <h2>Subscribe</h2>
+            <h3>Get updates and tips</h3>
+          </hgroup>
+          <form class="grid" onsubmit="event.preventDefault(); alert('Thanks! (demo)')">
+            <input type="text" id="firstname" name="firstname" placeholder="First name" aria-label="First name" required>
+            <input type="email" id="email" name="email" placeholder="Email address" aria-label="Email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </article>
+      </section>
+    </div>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If you'd like help customizing this template, email <a href="mailto:you@example.com">you@example.com</a> or link to your social accounts.</p>
+    </section>
+
+    <footer class="container">
+      <small>
+        <a href="#">Link 1</a> • <a href="#">Link 2</a>
+      </small>
+      <p style="margin-top:0.5rem; font-size:0.9rem; color: #666;">© <span id="year"></span> MyBrand</p>
+    </footer>
+  </main>
+
+  <script>
+    // Small script: set copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!--
+    README / Quick guide (you can remove this comment in production)
+
+    1) Edit this file locally:
+       - Save as index.html and open in your browser.
+
+    2) Test changes:
+       - Make edits, refresh the browser to see updates.
+
+    3) Put it online (simple options):
+       - GitHub Pages: push to a repo and enable Pages (branch: main or gh-pages).
+       - Netlify or Vercel: drag-and-drop the folder or connect your Git repo for automatic deploys.
+
+    4) Useful commands (if you use git):
+       git init
+       git add .
+       git commit -m "initial site"
+       git remote add origin <your-repo-url>
+       git push -u origin main
+
+    5) Expand later:
+       - Add CSS file (styles.css) and link it.
+       - Add JS file for interactivity.
+       - Use a static site generator (Jekyll, Hugo, Eleventy) for blogs.
+       - Use a domain registrar (Namecheap, Google Domains) and point DNS to your host.
+
+    6) Accessibility & SEO quick tips:
+       - Use descriptive alt text for images.
+       - Use semantic headings (h1..h3) and landmarks (nav, main, footer).
+       - Add meta description for search engines.
+
+    7) Need help customizing? Reply with: "Customize: [theme or feature]" and I will update the template.
+  -->
+</body>
+</html>
